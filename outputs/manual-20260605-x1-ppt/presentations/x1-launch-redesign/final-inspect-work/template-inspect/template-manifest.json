@@ -1,0 +1,111 @@
+{
+  "sourcePptx": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/output/X1新品上市方案_排版优化版.pptx",
+  "workspace": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work",
+  "outDir": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect",
+  "generatedAt": "2026-06-05T08:53:13.661Z",
+  "slideCount": 5,
+  "slideArtifacts": [
+    {
+      "slide": 1,
+      "previewPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/source-slides/source-slide-01.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-01.png",
+      "layoutPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/layouts/source-slide-01.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-01.layout.json"
+    },
+    {
+      "slide": 2,
+      "previewPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/source-slides/source-slide-02.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-02.png",
+      "layoutPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/layouts/source-slide-02.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-02.layout.json"
+    },
+    {
+      "slide": 3,
+      "previewPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/source-slides/source-slide-03.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-03.png",
+      "layoutPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/layouts/source-slide-03.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-03.layout.json"
+    },
+    {
+      "slide": 4,
+      "previewPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/source-slides/source-slide-04.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-04.png",
+      "layoutPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/layouts/source-slide-04.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-04.layout.json"
+    },
+    {
+      "slide": 5,
+      "previewPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/source-slides/source-slide-05.png",
+      "previewRelativePath": "template-inspect/source-slides/source-slide-05.png",
+      "layoutPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/layouts/source-slide-05.layout.json",
+      "layoutRelativePath": "template-inspect/layouts/source-slide-05.layout.json"
+    }
+  ],
+  "inspectPath": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/template-inspect.ndjson",
+  "inspectRelativePath": "template-inspect/template-inspect.ndjson",
+  "inspectTruncated": true,
+  "inspectMetadata": {
+    "revision": "ojemgu",
+    "target": {
+      "id": "pr/7yu94m"
+    },
+    "kind": {
+      "requested": "slide,textbox,shape,image,table,chart",
+      "tokens": [
+        "slide",
+        "textbox",
+        "shape",
+        "image",
+        "table",
+        "chart"
+      ]
+    },
+    "include": {
+      "tokens": []
+    },
+    "exclude": {
+      "tokens": []
+    },
+    "notices": []
+  },
+  "extractedMedia": [
+    {
+      "entry": "ppt/media/image.png",
+      "path": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/assets/ppt/media/image.png",
+      "relativePath": "template-inspect/assets/ppt/media/image.png",
+      "bytes": 172650
+    },
+    {
+      "entry": "ppt/media/image2.png",
+      "path": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/assets/ppt/media/image2.png",
+      "relativePath": "template-inspect/assets/ppt/media/image2.png",
+      "bytes": 627306
+    },
+    {
+      "entry": "ppt/media/image3.png",
+      "path": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/assets/ppt/media/image3.png",
+      "relativePath": "template-inspect/assets/ppt/media/image3.png",
+      "bytes": 133869
+    },
+    {
+      "entry": "ppt/media/image4.png",
+      "path": "/Users/hk10005/Documents/MKT OS/outputs/manual-20260605-x1-ppt/presentations/x1-launch-redesign/final-inspect-work/template-inspect/assets/ppt/media/image4.png",
+      "relativePath": "template-inspect/assets/ppt/media/image4.png",
+      "bytes": 134654
+    }
+  ],
+  "fonts": [
+    "+mj-lt",
+    "+mn-lt",
+    "Arial",
+    "Calibri",
+    "Calibri Light",
+    "Noto Sans SC"
+  ],
+  "packageParts": {
+    "mediaCount": 4,
+    "slideXmlCount": 5,
+    "chartCount": 0,
+    "tableSlideCount": 0
+  }
+}

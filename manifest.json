@@ -1,0 +1,42 @@
+{
+  "name": "codex-dtc-ai-coding-starter-pack",
+  "version": "0528-NEW",
+  "description": "A generic AI coding governance starter pack for non-technical marketing teams building internal tools, dashboards, campaign workflows, and lightweight SaaS products with Codex.",
+  "audience": [
+    "non-technical marketers",
+    "growth teams",
+    "ecommerce operators",
+    "brand teams",
+    "agency teams"
+  ],
+  "default_mode": "simple_mode",
+  "principles": [
+    "mock data first",
+    "one small version at a time",
+    "plan before complex work",
+    "beautiful UI by default",
+    "no real secrets in code or chat",
+    "review code health before handoff",
+    "sync product documents after behavior changes"
+  ],
+  "entry_files": [
+    "00_非技术同事先看.md",
+    "01_五个万能口令.md",
+    "AGENTS.md"
+  ],
+  "included_skills": [
+    "simple-mode",
+    "code-health-auditor",
+    "ui-quality-reviewer",
+    "xtool-ui-polish",
+    "xtool-release-check"
+  ],
+  "safety": {
+    "contains_real_tokens": false,
+    "contains_real_api_keys": false,
+    "contains_real_app_secrets": false,
+    "contains_env_local": false,
+    "contains_project_code": false,
+    "uses_mock_data_first": true
+  }
+}

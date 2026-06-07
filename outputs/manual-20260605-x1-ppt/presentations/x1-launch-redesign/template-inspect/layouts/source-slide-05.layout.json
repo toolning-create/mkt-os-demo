@@ -1,0 +1,2998 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/mlkjm1cf",
+    "id": "mlkjm1cf",
+    "slide": 6,
+    "layoutId": "/ppt/slideLayouts/slideLayout12.xml",
+    "layoutName": "默认主题",
+    "layoutType": "tx",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "backgroundColor": "#111827",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "Office 主题​​",
+    "colors": {
+      "accent1": "#4472C4",
+      "accent2": "#ED7D31",
+      "accent3": "#A5A5A5",
+      "accent4": "#FFC000",
+      "accent5": "#5B9BD5",
+      "accent6": "#70AD47",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#A7A7A7",
+      "lt2": "#535353",
+      "hlink": "#0000FF",
+      "folHlink": "#FF00FF"
+    },
+    "fontScheme": {
+      "name": "Office 主题​​",
+      "majorFont": {
+        "latinTypeface": "Helvetica",
+        "eastAsianTypeface": "Helvetica",
+        "complexScriptTypeface": "Helvetica"
+      },
+      "minorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "Arial",
+        "complexScriptTypeface": "Arial"
+      }
+    },
+    "typefaces": [
+      "Arial",
+      "Arial Black",
+      "Helvetica",
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout12.xml",
+      "name": "默认主题",
+      "type": "tx",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout12.xml/113",
+          "id": "113",
+          "name": "幻灯片编号",
+          "bbox": [
+            618.67,
+            648,
+            298.67,
+            38.67
+          ],
+          "geometry": "rect"
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "type": "master",
+      "backgroundColor": "#FFFFFF",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/2",
+          "id": "2",
+          "name": "标题文本",
+          "bbox": [
+            64,
+            9.67,
+            1152,
+            158.33
+          ],
+          "geometry": "rect",
+          "text": "标题文本",
+          "textPreview": "标题文本",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题文本",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题文本"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/3",
+          "id": "3",
+          "name": "正文级别 1…",
+          "bbox": [
+            64,
+            168,
+            1152,
+            552
+          ],
+          "geometry": "rect",
+          "text": "正文级别 1\n正文级别 2\n正文级别 3\n正文级别 4\n正文级别 5",
+          "textPreview": "正文级别 1 | 正文级别 2 | 正文级别 3 | 正文级别 4 | 正文级别 5",
+          "resolvedTextStyle": {
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "正文级别 1",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 1"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "正文级别 2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 2"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "正文级别 3",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 3"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "正文级别 4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 4"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "正文级别 5",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 5"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/4",
+          "id": "4",
+          "name": "幻灯片编号",
+          "bbox": [
+            872.12,
+            504.81,
+            21.88,
+            20.14
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "wrap": "none",
+            "autoFit": "resizeShapeToFitText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "lineWidth": 1.33
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lszqtcj6",
+      "id": "537",
+      "name": "AutoShape 2",
+      "bbox": [
+        43.26,
+        30.91,
+        490.63,
+        153.57
+      ],
+      "geometry": "rect",
+      "text": "精准打透激光垂类圈层：KOL合作与投放",
+      "textPreview": "精准打透激光垂类圈层：KOL合作与投放",
+      "resolvedFontSize": 42.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 42.67,
+        "typeface": "Arial Black",
+        "color": "#34D399",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "精准打透激光垂类圈层："
+          },
+          {
+            "index": 2,
+            "text": "KOL合作与投放"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "精准打透激光垂类圈层：KOL合作与投放",
+          "runs": [
+            {
+              "index": 1,
+              "text": "精准打透激光垂类圈层：",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            },
+            {
+              "index": 2,
+              "text": "KOL",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "合作与投放",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1gvy90j",
+      "id": "538",
+      "name": "AutoShape 3",
+      "bbox": [
+        557.53,
+        7.82,
+        335.16,
+        348.23
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineColor": "rgba(52, 211, 153, 0.3)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zidonyd0",
+      "id": "539",
+      "name": "AutoShape 4",
+      "bbox": [
+        557.53,
+        7.82,
+        335.16,
+        4.66
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#34D399",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "541",
+      "name": "AutoShape 6",
+      "bbox": [
+        569.2,
+        -4.2,
+        346.4,
+        117.2
+      ],
+      "geometry": "rect",
+      "text": "激光垂类头部\n垂直深耕，树立专业口碑",
+      "textPreview": "激光垂类头部 | 垂直深耕，树立专业口碑",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "激光垂类头部"
+          },
+          {
+            "index": 2,
+            "text": "垂直深耕，树立专业口碑"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "激光垂类头部",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "fontSize": 29.33,
+            "typeface": "Arial Black",
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "激光",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "垂类头部",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "垂直深耕，树立专业口碑",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#9CA3AF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "垂直深耕",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 2,
+              "text": "，",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 3,
+              "text": "树立专业口碑",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "542",
+      "name": "AutoShape 7",
+      "bbox": [
+        569.21,
+        81.78,
+        327.13,
+        48.47
+      ],
+      "geometry": "rect",
+      "text": "粉丝量级：10-50万",
+      "textPreview": "粉丝量级：10-50万",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "粉丝量级：10-50万"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "粉丝量级：10-50万",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#D1D5DB"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "粉丝量级：",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB"
+            },
+            {
+              "index": 2,
+              "text": "10",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "-",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 4,
+              "text": "50",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 5,
+              "text": "万",
+              "fontSize": 32,
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "543",
+      "name": "AutoShape 8",
+      "bbox": [
+        569.21,
+        296.73,
+        302.26,
+        63.86
+      ],
+      "geometry": "rect",
+      "text": "核心标签：激光极限测试专家、工业级设备评测标杆、硬核技术派",
+      "textPreview": "核心标签：激光极限测试专家、工业级设备评测标杆、硬核技术派",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "核心标签：激光极限测试专家、工业级"
+          },
+          {
+            "index": 2,
+            "text": "设备评测标杆、硬核技术派"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "核心标签：激光极限测试专家、工业级设备评测标杆、硬核技术派",
+          "runs": [
+            {
+              "index": 1,
+              "text": "核心标签：激光极限测试专家、工业级设备评测标杆、硬核技术派"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "544",
+      "name": "AutoShape 9",
+      "bbox": [
+        556.92,
+        365.19,
+        338.68,
+        340.31
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineColor": "rgba(14, 165, 233, 0.3)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "545",
+      "name": "AutoShape 10",
+      "bbox": [
+        556.92,
+        365.19,
+        338.68,
+        4.6
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(52, 211, 153, 1)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "547",
+      "name": "AutoShape 12",
+      "bbox": [
+        569.19,
+        377.41,
+        272.33,
+        72.67
+      ],
+      "geometry": "rect",
+      "text": "工具超头部红人\n品牌曝光，辅助破圈",
+      "textPreview": "工具超头部红人 | 品牌曝光，辅助破圈",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "工具超头部红人"
+          },
+          {
+            "index": 2,
+            "text": "品牌曝光，辅助破圈"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "工具超头部红人",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "fontSize": 29.33,
+            "typeface": "Arial Black",
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "工具超头部",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "红人",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "品牌曝光，辅助破圈",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#9CA3AF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "品牌曝光，辅助破圈",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "548",
+      "name": "AutoShape 13",
+      "bbox": [
+        569.19,
+        445.57,
+        353.07,
+        48.47
+      ],
+      "geometry": "rect",
+      "text": "粉丝量级：100万+",
+      "textPreview": "粉丝量级：100万+",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "粉丝量级：100万+"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "粉丝量级：100万+",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#D1D5DB"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "粉丝量级：",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB"
+            },
+            {
+              "index": 2,
+              "text": "1",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "00万",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 4,
+              "text": "+",
+              "fontSize": 32,
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "549",
+      "name": "AutoShape 14",
+      "bbox": [
+        563.35,
+        639.9,
+        313.95,
+        67.33
+      ],
+      "geometry": "rect",
+      "text": "核心标签：传奇 Maker、金属木工双料大师、硬核手工匠人、极限制作专家",
+      "textPreview": "核心标签：传奇 Maker、金属木工双料大师、硬核手工匠人、极限制作专家",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "核心标签：传奇"
+          },
+          {
+            "index": 2,
+            "text": "Maker、金属木工双料大师、硬核手工"
+          },
+          {
+            "index": 3,
+            "text": "匠人、极限制作专家"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "核心标签：传奇 Maker、金属木工双料大师、硬核手工匠人、极限制作专家",
+          "runs": [
+            {
+              "index": 1,
+              "text": "核心标签：传奇 Maker、金属木工双料大师、硬核手工匠人"
+            },
+            {
+              "index": 2,
+              "text": "、"
+            },
+            {
+              "index": 3,
+              "text": "极限制作专家"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "8",
+      "name": "AutoShape 3",
+      "bbox": [
+        916.33,
+        365.15,
+        336.58,
+        339.92
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineColor": "rgba(52, 211, 153, 0.3)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "9",
+      "name": "AutoShape 4",
+      "bbox": [
+        916.33,
+        365.04,
+        336.58,
+        4.53
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#34D399",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y90je9cv",
+      "id": "11",
+      "name": "AutoShape 6",
+      "bbox": [
+        927.17,
+        351.04,
+        343,
+        117.13
+      ],
+      "geometry": "rect",
+      "text": "SMB头部红人\n实景演示，场景种草",
+      "textPreview": "SMB头部红人 | 实景演示，场景种草",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SMB头部红人"
+          },
+          {
+            "index": 2,
+            "text": "实景演示，场景种草"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SMB头部红人",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "fontSize": 29.33,
+            "typeface": "Arial Black",
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SMB",
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "头部",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 3,
+              "text": "红人",
+              "fontSize": 29.33,
+              "typeface": "Arial Black",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "实景演示，场景种草",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#9CA3AF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "实景演示",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 2,
+              "text": "，",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 3,
+              "text": "场景种草",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5wjudg7a",
+      "id": "12",
+      "name": "AutoShape 7",
+      "bbox": [
+        927.17,
+        446.01,
+        325.53,
+        48.47
+      ],
+      "geometry": "rect",
+      "text": "粉丝量级：30-100万",
+      "textPreview": "粉丝量级：30-100万",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "粉丝量级：30-100万"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "粉丝量级：30-100万",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#D1D5DB"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "粉丝量级：",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB"
+            },
+            {
+              "index": 2,
+              "text": "30",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "-",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 4,
+              "text": "100",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 5,
+              "text": "万",
+              "fontSize": 32,
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbq1oryt",
+      "id": "13",
+      "name": "AutoShape 8",
+      "bbox": [
+        929.92,
+        650.2,
+        322.78,
+        65.6
+      ],
+      "geometry": "rect",
+      "text": "核心标签：工作室效率大师、数字制造实战派、极简实用主义者、SMB 创业导师\n",
+      "textPreview": "核心标签：工作室效率大师、数字制造实战派、极简实用主义者、SMB 创业导师 |",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "核心标签：工作室效率大师、数字制造实"
+          },
+          {
+            "index": 2,
+            "text": "战派、极简实用主义者、SMB 创业导师"
+          },
+          {
+            "index": 3,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "核心标签：工作室效率大师、数字制造实战派、极简实用主义者、SMB 创业导师",
+          "runs": [
+            {
+              "index": 1,
+              "text": "核心标签：工作室效率大师、数字制造实战派、极简实用主义者、SMB 创业导师"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "14",
+      "name": "AutoShape 14",
+      "bbox": [
+        569.19,
+        475.23,
+        373.76,
+        73.71
+      ],
+      "geometry": "rect",
+      "text": "Jimmydiresta",
+      "textPreview": "Jimmydiresta",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Jimmydiresta"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Jimmydiresta",
+          "runs": [
+            {
+              "index": 1,
+              "text": "J",
+              "fontSize": 26.67,
+              "color": "#34D399"
+            },
+            {
+              "index": 2,
+              "text": "immydiresta",
+              "fontSize": 26.67,
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 18,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/donyd0z6",
+      "id": "550",
+      "name": "图片 14",
+      "bbox": [
+        614.29,
+        532.09,
+        182.15,
+        97.24
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image9.png",
+        "contentType": "image/png",
+        "byteLength": 133869
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image9.png",
+        "contentType": "image/png",
+        "byteLength": 133869
+      }
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "17",
+      "name": "AutoShape 14",
+      "bbox": [
+        927.17,
+        495.7,
+        215.94,
+        35.08
+      ],
+      "geometry": "rect",
+      "text": "Jensen Tung",
+      "textPreview": "Jensen Tung",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Jensen Tung"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Jensen Tung",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Jensen Tung",
+              "fontSize": 26.67,
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "18",
+      "name": "AutoShape 14",
+      "bbox": [
+        569.2,
+        113,
+        373.76,
+        73.71
+      ],
+      "geometry": "rect",
+      "text": "Make or Break Shop",
+      "textPreview": "Make or Break Shop",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Make or Break Shop"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Make or Break Shop",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Make or Break Shop",
+              "fontSize": 26.67,
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 21,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/k3q5o7qp",
+      "id": "551",
+      "name": "图片 18",
+      "bbox": [
+        1008.43,
+        532.09,
+        180.48,
+        97.25
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image10.png",
+        "contentType": "image/png",
+        "byteLength": 134654
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image10.png",
+        "contentType": "image/png",
+        "byteLength": 134654
+      }
+    },
+    {
+      "order": 22,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/vixczed8",
+      "id": "552",
+      "name": "图片 20",
+      "bbox": [
+        614.31,
+        186.73,
+        182.13,
+        103.47
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image11.png",
+        "contentType": "image/png",
+        "byteLength": 172650
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image11.png",
+        "contentType": "image/png",
+        "byteLength": 172650
+      }
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "16",
+      "name": "AutoShape 3",
+      "bbox": [
+        916.33,
+        9.39,
+        336.58,
+        346.66
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineColor": "rgba(52, 211, 153, 0.3)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "20",
+      "name": "AutoShape 4",
+      "bbox": [
+        916.33,
+        9.28,
+        336.58,
+        4.62
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#34D399",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "22",
+      "name": "AutoShape 6",
+      "bbox": [
+        929.92,
+        -4.2,
+        343,
+        117.13
+      ],
+      "geometry": "rect",
+      "text": "场景类（木工、金属）\n实景演示，场景种草",
+      "textPreview": "场景类（木工、金属） | 实景演示，场景种草",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "场景类（木工、金属）"
+          },
+          {
+            "index": 2,
+            "text": "实景演示，场景种草"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "场景类（木工、金属）",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "fontSize": 29.33,
+            "typeface": "Arial Black",
+            "color": "#FFFFFF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "场景类（木工、金属）",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "实景演示，场景种草",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#9CA3AF"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "实景演示",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 2,
+              "text": "，",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            },
+            {
+              "index": 3,
+              "text": "场景种草",
+              "typeface": "Arial Black",
+              "color": "#9CA3AF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "23",
+      "name": "AutoShape 7",
+      "bbox": [
+        934.58,
+        81.78,
+        325.53,
+        48.47
+      ],
+      "geometry": "rect",
+      "text": "粉丝量级：30-100万",
+      "textPreview": "粉丝量级：30-100万",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "粉丝量级：30-100万"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "粉丝量级：30-100万",
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#D1D5DB"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "粉丝量级：",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB"
+            },
+            {
+              "index": 2,
+              "text": "30",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "-",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 4,
+              "text": "100",
+              "fontSize": 32,
+              "color": "#34D399"
+            },
+            {
+              "index": 5,
+              "text": "万",
+              "fontSize": 32,
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "24",
+      "name": "AutoShape 8",
+      "bbox": [
+        934.59,
+        296.73,
+        300.44,
+        54.3
+      ],
+      "geometry": "rect",
+      "text": "核心标签：个人专业匠人型 KOL，专注于手工定制刀具锻造领域",
+      "textPreview": "核心标签：个人专业匠人型 KOL，专注于手工定制刀具锻造领域",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "核心标签：个人专业匠人型"
+          },
+          {
+            "index": 2,
+            "text": "KOL，专注于手工定制刀具锻造领域"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "核心标签：个人专业匠人型 KOL，专注于手工定制刀具锻造领域",
+          "runs": [
+            {
+              "index": 1,
+              "text": "核心标签：个人专业匠人型 KOL，专注于手工定制刀具锻造领域"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "25",
+      "name": "AutoShape 14",
+      "bbox": [
+        934.58,
+        113,
+        373.76,
+        73.71
+      ],
+      "geometry": "rect",
+      "text": "Kyle Royer",
+      "textPreview": "Kyle Royer",
+      "resolvedFontSize": 17.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17.33,
+        "typeface": "Arial Black",
+        "color": "#9CA3AF",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Kyle Royer"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Kyle Royer",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Kyle Royer",
+              "fontSize": 26.67,
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 117000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 29,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/2x4nap4r",
+      "id": "553",
+      "name": "Picture 3",
+      "bbox": [
+        1013.7,
+        186.71,
+        167.28,
+        103.47
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image12.png",
+        "contentType": "image/png",
+        "byteLength": 627306
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image12.png",
+        "contentType": "image/png",
+        "byteLength": 627306
+      }
+    },
+    {
+      "order": 30,
+      "kind": "table",
+      "scope": "slide",
+      "aid": "tb/1orytsvu",
+      "id": "554",
+      "name": "Table 5",
+      "bbox": [
+        29.3,
+        210.67,
+        504.6,
+        456.62
+      ],
+      "text": "资源层级 | 类型 | 占比\n头部 KOL\n（50万以上） | 泛DIY类头部 | 5%\n头部 KOL\n（10万-50万） | 垂类专业 | 25%\n场景类\n（木工、金属） | 15%\nSMB类 | 10%\n腰部 KOL（1-10万） | 垂类专业 | 20%\n场景类\n（木工、金属、婚礼等） | 10%\n尾部 / KOC | 垂类综合口碑铺量 | 15%",
+      "textPreview": "资源层级 | 类型 | 占比 | 头部 KOL | （50万以上） | 泛DIY类头部 | 5% | 头部 KOL | （10万-50万） | 垂类专业 | 25% | 场景类 | （木工、金属） | 15% | SMB类 | 10% | 腰部 KOL（1-10万） | 垂...",
+      "rows": 8,
+      "cols": 3,
+      "cells": [
+        {
+          "index": 1,
+          "row": 1,
+          "column": 1,
+          "bbox": [
+            29.3,
+            210.67,
+            149.6,
+            57.08
+          ],
+          "text": "资源层级",
+          "textPreview": "资源层级",
+          "textDirection": "horz",
+          "fillColor": "rgba(0, 176, 80, 1)",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "资源层级",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "资源层级",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "column": 2,
+          "bbox": [
+            178.9,
+            210.67,
+            228.8,
+            57.08
+          ],
+          "text": "类型",
+          "textPreview": "类型",
+          "textDirection": "horz",
+          "fillColor": "rgba(0, 176, 80, 1)",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "类型",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "类型",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "row": 1,
+          "column": 3,
+          "bbox": [
+            407.7,
+            210.67,
+            126.2,
+            57.08
+          ],
+          "text": "占比",
+          "textPreview": "占比",
+          "textDirection": "horz",
+          "fillColor": "rgba(0, 176, 80, 1)",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "占比",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "占比",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "row": 2,
+          "column": 1,
+          "bbox": [
+            29.3,
+            267.74,
+            149.6,
+            57.08
+          ],
+          "text": "头部 KOL\n（50万以上）",
+          "textPreview": "头部 KOL | （50万以上）",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "头部 KOL",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "头部 KOL",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "（50万以上）",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "（50万以上）",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "row": 2,
+          "column": 2,
+          "bbox": [
+            178.9,
+            267.74,
+            228.8,
+            57.08
+          ],
+          "text": "泛DIY类头部",
+          "textPreview": "泛DIY类头部",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "泛DIY类头部",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "泛DIY类头部",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "row": 2,
+          "column": 3,
+          "bbox": [
+            407.7,
+            267.74,
+            126.2,
+            57.08
+          ],
+          "text": "5%",
+          "textPreview": "5%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "5%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "5%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "row": 3,
+          "column": 1,
+          "rowSpan": 3,
+          "bbox": [
+            29.3,
+            324.82,
+            149.6,
+            171.23
+          ],
+          "text": "头部 KOL\n（10万-50万）",
+          "textPreview": "头部 KOL | （10万-50万）",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "头部 KOL",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "头部 KOL",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "（10万-50万）",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "（10万-50万）",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "row": 3,
+          "column": 2,
+          "bbox": [
+            178.9,
+            324.82,
+            228.8,
+            57.08
+          ],
+          "text": "垂类专业",
+          "textPreview": "垂类专业",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "垂类专业",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "垂类专业",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "row": 3,
+          "column": 3,
+          "bbox": [
+            407.7,
+            324.82,
+            126.2,
+            57.08
+          ],
+          "text": "25%",
+          "textPreview": "25%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "25%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "2",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                },
+                {
+                  "index": 2,
+                  "text": "5",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                },
+                {
+                  "index": 3,
+                  "text": "%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "row": 4,
+          "column": 1,
+          "bbox": [
+            29.3,
+            381.9,
+            149.6,
+            57.08
+          ]
+        },
+        {
+          "index": 11,
+          "row": 4,
+          "column": 2,
+          "bbox": [
+            178.9,
+            381.9,
+            228.8,
+            57.08
+          ],
+          "text": "场景类\n（木工、金属）",
+          "textPreview": "场景类 | （木工、金属）",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "场景类",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "场景类",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "（木工、金属）",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "（木工、金属）",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "row": 4,
+          "column": 3,
+          "bbox": [
+            407.7,
+            381.9,
+            126.2,
+            57.08
+          ],
+          "text": "15%",
+          "textPreview": "15%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "15%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "15%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "row": 5,
+          "column": 1,
+          "bbox": [
+            29.3,
+            438.98,
+            149.6,
+            57.08
+          ]
+        },
+        {
+          "index": 14,
+          "row": 5,
+          "column": 2,
+          "bbox": [
+            178.9,
+            438.98,
+            228.8,
+            57.08
+          ],
+          "text": "SMB类",
+          "textPreview": "SMB类",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "SMB类",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "SMB类",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "row": 5,
+          "column": 3,
+          "bbox": [
+            407.7,
+            438.98,
+            126.2,
+            57.08
+          ],
+          "text": "10%",
+          "textPreview": "10%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "10%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "1",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                },
+                {
+                  "index": 2,
+                  "text": "0",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                },
+                {
+                  "index": 3,
+                  "text": "%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "row": 6,
+          "column": 1,
+          "rowSpan": 2,
+          "bbox": [
+            29.3,
+            496.06,
+            149.6,
+            114.16
+          ],
+          "text": "腰部 KOL（1-10万）",
+          "textPreview": "腰部 KOL（1-10万）",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "腰部 KOL（1-10万）",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "腰部 KOL（1-10万）",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "row": 6,
+          "column": 2,
+          "bbox": [
+            178.9,
+            496.06,
+            228.8,
+            57.08
+          ],
+          "text": "垂类专业",
+          "textPreview": "垂类专业",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "垂类专业",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "垂类专业",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "row": 6,
+          "column": 3,
+          "bbox": [
+            407.7,
+            496.06,
+            126.2,
+            57.08
+          ],
+          "text": "20%",
+          "textPreview": "20%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "20%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "2",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                },
+                {
+                  "index": 2,
+                  "text": "0%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 19,
+          "row": 7,
+          "column": 1,
+          "bbox": [
+            29.3,
+            553.13,
+            149.6,
+            57.08
+          ]
+        },
+        {
+          "index": 20,
+          "row": 7,
+          "column": 2,
+          "bbox": [
+            178.9,
+            553.13,
+            228.8,
+            57.08
+          ],
+          "text": "场景类\n（木工、金属、婚礼等）",
+          "textPreview": "场景类 | （木工、金属、婚礼等）",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "场景类",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "场景类",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "（木工、金属、婚礼等）",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "（木工、金属、婚礼等）",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 21,
+          "row": 7,
+          "column": 3,
+          "bbox": [
+            407.7,
+            553.13,
+            126.2,
+            57.08
+          ],
+          "text": "10%",
+          "textPreview": "10%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "10%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "1",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                },
+                {
+                  "index": 2,
+                  "text": "0%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 22,
+          "row": 8,
+          "column": 1,
+          "bbox": [
+            29.3,
+            610.21,
+            149.6,
+            57.08
+          ],
+          "text": "尾部 / KOC",
+          "textPreview": "尾部 / KOC",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "尾部 / KOC",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "尾部 / KOC",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#FFFFFF",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 23,
+          "row": 8,
+          "column": 2,
+          "bbox": [
+            178.9,
+            610.21,
+            228.8,
+            57.08
+          ],
+          "text": "垂类综合口碑铺量",
+          "textPreview": "垂类综合口碑铺量",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "垂类综合口碑铺量",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "垂类综合口碑铺量",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399",
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 24,
+          "row": 8,
+          "column": 3,
+          "bbox": [
+            407.7,
+            610.21,
+            126.2,
+            57.08
+          ],
+          "text": "15%",
+          "textPreview": "15%",
+          "textDirection": "horz",
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "15%",
+              "resolvedTextStyle": {
+                "alignment": "center"
+              },
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "1",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                },
+                {
+                  "index": 2,
+                  "text": "5",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                },
+                {
+                  "index": 3,
+                  "text": "%",
+                  "fontSize": 18.67,
+                  "typeface": "微软雅黑",
+                  "color": "#34D399"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

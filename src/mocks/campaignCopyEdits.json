@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "sourceVersion": "v0.6.37",
+  "edits": {
+    "mktOsHome.navigation[id=workspace].description": "与当前角色有关的任务提醒",
+    "mktOsHome.navigation[id=schedule].description": "纵览全局和查看排期",
+    "mktOsHome.navigation[id=data-hub].description": "可以进行多维筛选的资源排布和目标进度",
+    "mktOsHome.navigation[id=role-setting].description": "根据分工进行角色和职责配置",
+    "mktOsHome.navigation[id=workspace].label": "我的待办",
+    "mktOsHome.pushRules[id=approval-pass-push].category": "确认",
+    "mktOsHome.pushRules[id=approval-stop-push].category": "确认",
+    "mktOsHome.overview.subtitle": "Campaign 是营销活动的核心作战单元。\n我们以 Campaign 的名义，把产品、区域、职能整合到一起，基于准确的产品理解和清晰的用户洞察，制作有审美和吸引力的内容，作出行之有效的信息传达，来促进营销项目的增长。",
+    "mktOsHome.navigation[id=workspace].shortLabel": "我的"
+  }
+}

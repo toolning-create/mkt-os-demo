@@ -1,0 +1,2423 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/s72x4nap",
+    "id": "s72x4nap",
+    "slide": 4,
+    "layoutId": "/ppt/slideLayouts/slideLayout12.xml",
+    "layoutName": "默认主题",
+    "layoutType": "tx",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "backgroundColor": "#111827",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "Office 主题​​",
+    "colors": {
+      "accent1": "#4472C4",
+      "accent2": "#ED7D31",
+      "accent3": "#A5A5A5",
+      "accent4": "#FFC000",
+      "accent5": "#5B9BD5",
+      "accent6": "#70AD47",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#A7A7A7",
+      "lt2": "#535353",
+      "hlink": "#0000FF",
+      "folHlink": "#FF00FF"
+    },
+    "fontScheme": {
+      "name": "Office 主题​​",
+      "majorFont": {
+        "latinTypeface": "Helvetica",
+        "eastAsianTypeface": "Helvetica",
+        "complexScriptTypeface": "Helvetica"
+      },
+      "minorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "Arial",
+        "complexScriptTypeface": "Arial"
+      }
+    },
+    "typefaces": [
+      "Arial",
+      "Arial Black",
+      "Helvetica",
+      "Noto Sans SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout12.xml",
+      "name": "默认主题",
+      "type": "tx",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout12.xml/113",
+          "id": "113",
+          "name": "幻灯片编号",
+          "bbox": [
+            618.67,
+            648,
+            298.67,
+            38.67
+          ],
+          "geometry": "rect"
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "type": "master",
+      "backgroundColor": "#FFFFFF",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/2",
+          "id": "2",
+          "name": "标题文本",
+          "bbox": [
+            64,
+            9.67,
+            1152,
+            158.33
+          ],
+          "geometry": "rect",
+          "text": "标题文本",
+          "textPreview": "标题文本",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题文本",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题文本"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/3",
+          "id": "3",
+          "name": "正文级别 1…",
+          "bbox": [
+            64,
+            168,
+            1152,
+            552
+          ],
+          "geometry": "rect",
+          "text": "正文级别 1\n正文级别 2\n正文级别 3\n正文级别 4\n正文级别 5",
+          "textPreview": "正文级别 1 | 正文级别 2 | 正文级别 3 | 正文级别 4 | 正文级别 5",
+          "resolvedTextStyle": {
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "正文级别 1",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 1"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "正文级别 2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 2"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "正文级别 3",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 3"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "正文级别 4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 4"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "正文级别 5",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 5"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/4",
+          "id": "4",
+          "name": "幻灯片编号",
+          "bbox": [
+            872.12,
+            504.81,
+            21.88,
+            20.14
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "wrap": "none",
+            "autoFit": "resizeShapeToFitText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "lineWidth": 1.33
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "186",
+      "name": "AutoShape 2",
+      "bbox": [
+        80,
+        26.53,
+        1120,
+        64.6
+      ],
+      "geometry": "rect",
+      "text": "信息桥梁：The Next-Gen All-in-One Laser Factory",
+      "textPreview": "信息桥梁：The Next-Gen All-in-One Laser Factory",
+      "resolvedFontSize": 42.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 42.67,
+        "typeface": "Arial Black",
+        "color": "#34D399",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "信息桥梁：The Next-Gen All-in-One Laser Factory"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "信息桥梁：The Next-Gen All-in-One Laser Factory",
+          "runs": [
+            {
+              "index": 1,
+              "text": "信息桥梁：The Next-Gen All-in-"
+            },
+            {
+              "index": 2,
+              "text": "O"
+            },
+            {
+              "index": 3,
+              "text": "ne Laser Factory"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "187",
+      "name": "AutoShape 3",
+      "bbox": [
+        11.84,
+        109.59,
+        1280,
+        44.4
+      ],
+      "geometry": "rect",
+      "text": "All the Best Lasers, Built into One",
+      "textPreview": "All the Best Lasers, Built into One",
+      "resolvedFontSize": 29.33,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 29.33,
+        "typeface": "Arial Black",
+        "color": "#0EA5E9",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "All the Best Lasers, Built into One"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "All the Best Lasers, Built into One",
+          "runs": [
+            {
+              "index": 1,
+              "text": "All the Best Lasers, Built into One"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "188",
+      "name": "AutoShape 5",
+      "bbox": [
+        34.74,
+        577.79,
+        1210.49,
+        100.49
+      ],
+      "rotation": 0,
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineColor": "rgba(52, 211, 153, 0.8)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "189",
+      "name": "AutoShape 6",
+      "bbox": [
+        75.55,
+        590.53,
+        1125.5,
+        87.76
+      ],
+      "rotation": 0,
+      "geometry": "rect",
+      "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+      "textPreview": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+          "lineSpacingPercent": 150000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#D1D5DB",
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "为",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB",
+              "alignment": "center"
+            },
+            {
+              "index": 2,
+              "text": "【欧美个人SMB店主】",
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "在",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB",
+              "alignment": "center"
+            },
+            {
+              "index": 4,
+              "text": "【旺季爆单赶工 & 跨材质定制订单】",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 5,
+              "text": "场景下，通过",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB",
+              "alignment": "center"
+            },
+            {
+              "index": 6,
+              "text": "【4000mm/s四轴联动巨幅系统 & 行业首创多光源】",
+              "color": "#0EA5E9"
+            },
+            {
+              "index": 7,
+              "text": "，实现",
+              "typeface": "Arial Black",
+              "color": "#D1D5DB",
+              "alignment": "center"
+            },
+            {
+              "index": 8,
+              "text": "【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+              "color": "#FBBF24"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "4",
+      "name": "AutoShape 4",
+      "bbox": [
+        80,
+        188.04,
+        273.33,
+        360
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(255, 255, 255, 0.05)",
+      "lineColor": "rgba(20, 184, 166, 0.2)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "5",
+      "name": "AutoShape 5",
+      "bbox": [
+        80,
+        188.04,
+        273.33,
+        5.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(20, 184, 166, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 7,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/twra5gbq",
+      "id": "190",
+      "name": "Picture 6",
+      "bbox": [
+        96,
+        212.04,
+        32,
+        32
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image1.png",
+        "contentType": "image/png",
+        "byteLength": 465
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image1.png",
+        "contentType": "image/png",
+        "byteLength": 465
+      }
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4vmtwra",
+      "id": "7",
+      "name": "AutoShape 7",
+      "bbox": [
+        146.66,
+        191.13,
+        206.67,
+        73.8
+      ],
+      "geometry": "rect",
+      "text": "全能进化\n全光源覆盖，生意无边界 ",
+      "textPreview": "全能进化 | 全光源覆盖，生意无边界",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全能进化"
+          },
+          {
+            "index": 2,
+            "text": "全光源覆盖，生意无边界"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全能进化",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全能进化",
+              "fontSize": 24,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "全光源覆盖，生意无边界 ",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全光源覆盖，生意无边界 ",
+              "fontSize": 16,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "8",
+      "name": "Connector 8",
+      "bbox": [
+        96,
+        267.37,
+        241.33,
+        1.33
+      ],
+      "rotation": -0.32,
+      "geometry": "straightConnector1",
+      "fillColor": "rgba(222, 224, 227, 1)",
+      "lineColor": "rgba(255, 255, 255, 0.1)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "9",
+      "name": "AutoShape 9",
+      "bbox": [
+        93.33,
+        288.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+      "textPreview": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "首创多光源可调平台，一台设"
+          },
+          {
+            "index": 2,
+            "text": "备集成多种激光源，实现“一台"
+          },
+          {
+            "index": 3,
+            "text": "顶5台”的超高性价比配置。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#E2E8F0"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "10",
+      "name": "AutoShape 10",
+      "bbox": [
+        93.33,
+        388.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+      "textPreview": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "兼容百种材料工艺，轻松应对"
+          },
+          {
+            "index": 2,
+            "text": "复杂材质与多样SKU需求。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "11",
+      "name": "AutoShape 11",
+      "bbox": [
+        93.33,
+        481.37,
+        246.67,
+        66.66
+      ],
+      "geometry": "rect",
+      "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+      "textPreview": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "多工艺协同加工，一机即可完"
+          },
+          {
+            "index": 2,
+            "text": "成高阶复杂合成品制作，打破"
+          },
+          {
+            "index": 3,
+            "text": "传统设备的单一功能限制。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4vmtwra",
+      "id": "12",
+      "name": "AutoShape 12",
+      "bbox": [
+        366.66,
+        188.04,
+        273.33,
+        360
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(255, 255, 255, 0.05)",
+      "lineColor": "rgba(20, 184, 166, 0.2)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oj2t83it",
+      "id": "13",
+      "name": "AutoShape 13",
+      "bbox": [
+        366.66,
+        188.04,
+        273.33,
+        5.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(20, 184, 166, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 15,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/4byhgn29",
+      "id": "191",
+      "name": "Picture 14",
+      "bbox": [
+        382.66,
+        212.04,
+        32,
+        32
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 2038
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image3.png",
+        "contentType": "image/png",
+        "byteLength": 2038
+      }
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/61032lsz",
+      "id": "15",
+      "name": "AutoShape 15",
+      "bbox": [
+        433.32,
+        191.13,
+        206.67,
+        78.23
+      ],
+      "geometry": "rect",
+      "text": "产能革命\n极速生产，大有可为",
+      "textPreview": "产能革命 | 极速生产，大有可为",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "产能革命"
+          },
+          {
+            "index": 2,
+            "text": "极速生产，大有可为"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "产能革命",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "产能革命",
+              "fontSize": 24,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "极速生产，大有可为",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "极速生产，大有可为",
+              "fontSize": 16,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dsji5sne",
+      "id": "16",
+      "name": "Connector 16",
+      "bbox": [
+        382.66,
+        267.37,
+        241.33,
+        1.33
+      ],
+      "rotation": -0.32,
+      "geometry": "straightConnector1",
+      "fillColor": "rgba(222, 224, 227, 1)",
+      "lineColor": "rgba(255, 255, 255, 0.1)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7qpg3ex",
+      "id": "17",
+      "name": "AutoShape 17",
+      "bbox": [
+        380,
+        288.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+      "textPreview": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "4000mm/s"
+          },
+          {
+            "index": 2,
+            "text": "极速生产速度，小批量订单可"
+          },
+          {
+            "index": 3,
+            "text": "瞬间拉满效率，大幅压缩交付"
+          },
+          {
+            "index": 4,
+            "text": "周期。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#E2E8F0"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vahoza1g",
+      "id": "18",
+      "name": "AutoShape 18",
+      "bbox": [
+        380,
+        388.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+      "textPreview": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "拥有610×305mm级别振镜幅面"
+          },
+          {
+            "index": 2,
+            "text": "，轻松承接大尺寸设计需求，"
+          },
+          {
+            "index": 3,
+            "text": "拓展业务边界。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6tovahoz",
+      "id": "19",
+      "name": "AutoShape 19",
+      "bbox": [
+        382.66,
+        478.51,
+        246.67,
+        69.52
+      ],
+      "geometry": "rect",
+      "text": "CoreXY 运动框架\n2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+      "textPreview": "CoreXY 运动框架 | 2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CoreXY 运动框架"
+          },
+          {
+            "index": 2,
+            "text": "2500mm/s²"
+          },
+          {
+            "index": 3,
+            "text": "加速度，高加速度矢量切割，"
+          },
+          {
+            "index": 4,
+            "text": "转角不掉速。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CoreXY 运动框架",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "CoreXY 运动框架",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#D9D9D9"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2500mm/s² 加速度，高加速度矢量切割，转角不掉速",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 2,
+              "text": "。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#D9D9D9"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "20",
+      "name": "AutoShape 20",
+      "bbox": [
+        653.33,
+        188.04,
+        273.33,
+        360
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(255, 255, 255, 0.05)",
+      "lineColor": "rgba(20, 184, 166, 0.2)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "21",
+      "name": "AutoShape 21",
+      "bbox": [
+        653.33,
+        188.04,
+        273.33,
+        5.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(20, 184, 166, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 23,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/bq1oryts",
+      "id": "192",
+      "name": "Picture 22",
+      "bbox": [
+        669.33,
+        212.04,
+        32,
+        32
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 1651
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image5.png",
+        "contentType": "image/png",
+        "byteLength": 1651
+      }
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "23",
+      "name": "AutoShape 23",
+      "bbox": [
+        720.01,
+        193.37,
+        206.67,
+        96.91
+      ],
+      "geometry": "rect",
+      "text": "极简智造\n准备更少，出手更准\n",
+      "textPreview": "极简智造 | 准备更少，出手更准 |",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "极简智造"
+          },
+          {
+            "index": 2,
+            "text": "准备更少，出手更准"
+          },
+          {
+            "index": 3,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "极简智造",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "极简智造",
+              "fontSize": 24,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "准备更少，出手更准",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "准备更少，出手更准",
+              "fontSize": 16,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "24",
+      "name": "Connector 24",
+      "bbox": [
+        669.33,
+        267.37,
+        241.33,
+        1.33
+      ],
+      "rotation": -0.32,
+      "geometry": "straightConnector1",
+      "fillColor": "rgba(222, 224, 227, 1)",
+      "lineColor": "rgba(255, 255, 255, 0.1)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "25",
+      "name": "AutoShape 25",
+      "bbox": [
+        666.66,
+        288.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+      "textPreview": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全自动可视化极简智控，操作"
+          },
+          {
+            "index": 2,
+            "text": "直观易懂，新手也能极速上手"
+          },
+          {
+            "index": 3,
+            "text": "，省时更高效。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#E2E8F0"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "26",
+      "name": "AutoShape 26",
+      "bbox": [
+        666.66,
+        388.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+      "textPreview": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "配备双摄像头智能定位，实现“"
+          },
+          {
+            "index": 2,
+            "text": "所见即所得”，仅需3秒即可完"
+          },
+          {
+            "index": 3,
+            "text": "成精准定位，告别繁琐调试。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "27",
+      "name": "AutoShape 27",
+      "bbox": [
+        666.66,
+        481.37,
+        246.67,
+        66.67
+      ],
+      "geometry": "rect",
+      "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+      "textPreview": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "预知式人工智能料库自动排单"
+          },
+          {
+            "index": 2,
+            "text": "，智能规避错误流程，从源头"
+          },
+          {
+            "index": 3,
+            "text": "避免批量报废风险。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8bat47",
+      "id": "28",
+      "name": "AutoShape 28",
+      "bbox": [
+        940,
+        188.04,
+        273.33,
+        360
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(255, 255, 255, 0.05)",
+      "lineColor": "rgba(20, 184, 166, 0.2)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7u54zido",
+      "id": "29",
+      "name": "AutoShape 29",
+      "bbox": [
+        940,
+        188.04,
+        273.33,
+        5.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 6.67,
+          "right": 6.67,
+          "bottom": 6.67,
+          "left": 6.67
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(20, 184, 166, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 31,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/m58z25kb",
+      "id": "193",
+      "name": "Picture 30",
+      "bbox": [
+        956,
+        212.04,
+        32,
+        32
+      ],
+      "contentType": "image/png",
+      "asset": {
+        "assetId": "/ppt/media/image7.png",
+        "contentType": "image/png",
+        "byteLength": 1248
+      },
+      "fillImage": {
+        "assetId": "/ppt/media/image7.png",
+        "contentType": "image/png",
+        "byteLength": 1248
+      }
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "31",
+      "name": "AutoShape 31",
+      "bbox": [
+        994.4,
+        190.71,
+        206.67,
+        78.67
+      ],
+      "geometry": "rect",
+      "text": "可靠护航\n工业级防护，长时间更安心",
+      "textPreview": "可靠护航 | 工业级防护，长时间更安心",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "可靠护航"
+          },
+          {
+            "index": 2,
+            "text": "工业级防护，长时间更安心"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "可靠护航",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "可靠护航",
+              "fontSize": 24,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "工业级防护，长时间更安心",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "工业级防护，长时间更安心",
+              "fontSize": 16,
+              "typeface": "Noto Sans SC",
+              "color": "#14B8A6",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "32",
+      "name": "Connector 32",
+      "bbox": [
+        956,
+        267.37,
+        241.33,
+        1.33
+      ],
+      "rotation": -0.32,
+      "geometry": "straightConnector1",
+      "fillColor": "rgba(222, 224, 227, 1)",
+      "lineColor": "rgba(255, 255, 255, 0.1)",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "33",
+      "name": "AutoShape 33",
+      "bbox": [
+        953.33,
+        288.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "搭载全域智能安全防护，秒发现秒灭火。",
+      "textPreview": "搭载全域智能安全防护，秒发现秒灭火。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "搭载全域智能安全防护，"
+          },
+          {
+            "index": 2,
+            "text": "秒发现秒灭火。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "搭载全域智能安全防护，秒发现秒灭火。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "搭载全域智能安全防护，",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#E2E8F0"
+            },
+            {
+              "index": 2,
+              "text": "秒发现秒灭火。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "#E2E8F0"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "34",
+      "name": "AutoShape 34",
+      "bbox": [
+        953.33,
+        388.04,
+        246.67,
+        80
+      ],
+      "geometry": "rect",
+      "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+      "textPreview": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "一体压铸工业级机身，高精度"
+          },
+          {
+            "index": 2,
+            "text": "加工且稳定，旺季连轴转依旧"
+          },
+          {
+            "index": 3,
+            "text": "精准稳定。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            },
+            {
+              "index": 2,
+              "text": "。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "35",
+      "name": "AutoShape 35",
+      "bbox": [
+        953.32,
+        478.52,
+        246.67,
+        66.67
+      ],
+      "geometry": "rect",
+      "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+      "textPreview": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "达到Class1"
+          },
+          {
+            "index": 2,
+            "text": "家用级安全标准，安全无隐患"
+          },
+          {
+            "index": 3,
+            "text": "，无论是工作室还是门店经营"
+          },
+          {
+            "index": 4,
+            "text": "，均无使用禁区。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+              "fontSize": 17.33,
+              "typeface": "Noto Sans SC",
+              "color": "rgba(226, 232, 240, 0.8)"
+            }
+          ],
+          "bulletCharacter": "",
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    }
+  ],
+  "composeRuns": []
+}

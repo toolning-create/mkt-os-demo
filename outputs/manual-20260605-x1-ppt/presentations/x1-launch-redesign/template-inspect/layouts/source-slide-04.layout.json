@@ -1,0 +1,4229 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/val87ed8",
+    "id": "val87ed8",
+    "slide": 5,
+    "layoutId": "/ppt/slideLayouts/slideLayout12.xml",
+    "layoutName": "默认主题",
+    "layoutType": "tx",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "backgroundColor": "#111827",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "Office 主题​​",
+    "colors": {
+      "accent1": "#4472C4",
+      "accent2": "#ED7D31",
+      "accent3": "#A5A5A5",
+      "accent4": "#FFC000",
+      "accent5": "#5B9BD5",
+      "accent6": "#70AD47",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#A7A7A7",
+      "lt2": "#535353",
+      "hlink": "#0000FF",
+      "folHlink": "#FF00FF"
+    },
+    "fontScheme": {
+      "name": "Office 主题​​",
+      "majorFont": {
+        "latinTypeface": "Helvetica",
+        "eastAsianTypeface": "Helvetica",
+        "complexScriptTypeface": "Helvetica"
+      },
+      "minorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "Arial",
+        "complexScriptTypeface": "Arial"
+      }
+    },
+    "typefaces": [
+      "Arial",
+      "Arial Black",
+      "Helvetica",
+      "微软雅黑"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout12.xml",
+      "name": "默认主题",
+      "type": "tx",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout12.xml/113",
+          "id": "113",
+          "name": "幻灯片编号",
+          "bbox": [
+            618.67,
+            648,
+            298.67,
+            38.67
+          ],
+          "geometry": "rect"
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "type": "master",
+      "backgroundColor": "#FFFFFF",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/2",
+          "id": "2",
+          "name": "标题文本",
+          "bbox": [
+            64,
+            9.67,
+            1152,
+            158.33
+          ],
+          "geometry": "rect",
+          "text": "标题文本",
+          "textPreview": "标题文本",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题文本",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题文本"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/3",
+          "id": "3",
+          "name": "正文级别 1…",
+          "bbox": [
+            64,
+            168,
+            1152,
+            552
+          ],
+          "geometry": "rect",
+          "text": "正文级别 1\n正文级别 2\n正文级别 3\n正文级别 4\n正文级别 5",
+          "textPreview": "正文级别 1 | 正文级别 2 | 正文级别 3 | 正文级别 4 | 正文级别 5",
+          "resolvedTextStyle": {
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "正文级别 1",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 1"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "正文级别 2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 2"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "正文级别 3",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 3"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "正文级别 4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 4"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "正文级别 5",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 5"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/4",
+          "id": "4",
+          "name": "幻灯片编号",
+          "bbox": [
+            872.12,
+            504.81,
+            21.88,
+            20.14
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "wrap": "none",
+            "autoFit": "resizeShapeToFitText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "lineWidth": 1.33
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "3",
+      "name": "AutoShape 21",
+      "bbox": [
+        30.94,
+        602.91,
+        1204.78,
+        100
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "2",
+      "name": "AutoShape 21",
+      "bbox": [
+        29.1,
+        335.28,
+        1206.62,
+        253.62
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7ed8bat4",
+      "id": "502",
+      "name": "AutoShape 21",
+      "bbox": [
+        29.1,
+        171.18,
+        1206.62,
+        150.29
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#1F2937",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "483",
+      "name": "AutoShape 2",
+      "bbox": [
+        30.93,
+        2.51,
+        730.03,
+        64.6
+      ],
+      "geometry": "rect",
+      "text": "深度渗透Maker圈的内容路径",
+      "textPreview": "深度渗透Maker圈的内容路径",
+      "resolvedFontSize": 42.67,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 42.67,
+        "typeface": "Arial Black",
+        "color": "#34D399",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "深度渗透Maker圈的内容路径"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "深度渗透Maker圈的内容路径",
+          "runs": [
+            {
+              "index": 1,
+              "text": "深度渗透",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            },
+            {
+              "index": 2,
+              "text": "Maker",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            },
+            {
+              "index": 3,
+              "text": "圈的内容路径",
+              "typeface": "Arial Black",
+              "color": "#34D399"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "487",
+      "name": "AutoShape 6",
+      "bbox": [
+        142.39,
+        171.18,
+        303.34,
+        150.29
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "488",
+      "name": "AutoShape 7",
+      "bbox": [
+        171.38,
+        233.93,
+        242,
+        51.06
+      ],
+      "geometry": "rect",
+      "text": "低速+幅面受限，同时拥有振镜级极速与框架机大幅面，加工效率提升 3-10 倍\n一机兼容全品类材质，业务边界不再受限",
+      "textPreview": "低速+幅面受限，同时拥有振镜级极速与框架机大幅面，加工效率提升 3-10 倍 | 一机兼容全品类材质，业务边界不再受限",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 低速+"
+          },
+          {
+            "index": 2,
+            "text": "幅面受限，同时拥有振镜级极速与框架机大幅"
+          },
+          {
+            "index": 3,
+            "text": "面，加工效率提升 3-10 倍"
+          },
+          {
+            "index": 4,
+            "text": "• 一机兼容全品类材质，业务边界不再受限"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "低速+幅面受限，同时拥有振镜级极速与框架机大幅面，加工效率提升 3-10 倍",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#34D399"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "低速",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 2,
+              "text": "+",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 3,
+              "text": "幅面受限，同时拥有振镜级极速与框架机大幅面，加工效率提升 3-10 倍",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "一机兼容全品类材质，业务边界不再受限",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#34D399"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "一机兼容全品类材质，业务边界",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 2,
+              "text": "不再受限",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "489",
+      "name": "AutoShape 8",
+      "bbox": [
+        142.39,
+        335.29,
+        303.34,
+        253.61
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "490",
+      "name": "AutoShape 9",
+      "bbox": [
+        171.38,
+        510.66,
+        242,
+        56.15
+      ],
+      "geometry": "rect",
+      "text": "红人分享自己在相关领域遇到的痛点和困扰，自然引出产品作为解决方案，示例：\"我之前一直被 XX 问题困扰，直到我发现了这个X1...\"",
+      "textPreview": "红人分享自己在相关领域遇到的痛点和困扰，自然引出产品作为解决方案，示例：\"我之前一直被 XX 问题困扰，直到我发现了这个X1...\"",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 红人分享自己在相关领域遇到的痛点和困扰，"
+          },
+          {
+            "index": 2,
+            "text": "自然引出产品作为解决方案，"
+          },
+          {
+            "index": 3,
+            "text": "示例：\"我之前一直被 XX"
+          },
+          {
+            "index": 4,
+            "text": "问题困扰，直到我发现了这个X1...\""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "红人分享自己在相关领域遇到的痛点和困扰，自然引出产品作为解决方案，示例：\"我之前一直被 XX 问题困扰，直到我发现了这个X1...\"",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "红人分享自己在相关领域遇到的痛点和困扰",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 2,
+              "text": "，",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 3,
+              "text": "自然引出产品作为解决方案",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 4,
+              "text": "，",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 5,
+              "text": "示例：\"我之前一直被 XX 问题困扰，直到我发现了这个",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 6,
+              "text": "X1",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            },
+            {
+              "index": 7,
+              "text": "...\"",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "491",
+      "name": "AutoShape 10",
+      "bbox": [
+        142.4,
+        602.91,
+        303.35,
+        100
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "492",
+      "name": "AutoShape 11",
+      "bbox": [
+        171.38,
+        651.16,
+        179.78,
+        26.1
+      ],
+      "geometry": "rect",
+      "text": "鼓励用户分享自己现有设备的经历",
+      "textPreview": "鼓励用户分享自己现有设备的经历",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• "
+          },
+          {
+            "index": 2,
+            "text": "鼓励用户分享自己现有设备的经"
+          },
+          {
+            "index": 3,
+            "text": "历"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "鼓励用户分享自己现有设备的经历",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#F43F5E"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "鼓励用户分享自己现有设备的经历",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9",
+              "bold": true
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "496",
+      "name": "AutoShape 15",
+      "bbox": [
+        480.03,
+        171.91,
+        410.04,
+        150.29
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "498",
+      "name": "AutoShape 17",
+      "bbox": [
+        480.03,
+        335.29,
+        410.03,
+        253.61
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pkzupwb2",
+      "id": "500",
+      "name": "AutoShape 19",
+      "bbox": [
+        480.02,
+        602.91,
+        410.05,
+        100
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0z61032l",
+      "id": "501",
+      "name": "AutoShape 20",
+      "bbox": [
+        548.87,
+        660.13,
+        289.67,
+        26.1
+      ],
+      "geometry": "rect",
+      "text": "全职妈妈 Lisa 、大学生 Mike、退休老人 Tom、小微企业主 John \n",
+      "textPreview": "全职妈妈 Lisa 、大学生 Mike、退休老人 Tom、小微企业主 John  |",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 全职妈妈 Lisa 、大学生 Mike、退休老人"
+          },
+          {
+            "index": 2,
+            "text": "Tom、小微企业主 John"
+          },
+          {
+            "index": 3,
+            "text": ""
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全职妈妈 Lisa 、大学生 Mike、退休老人 Tom、小微企业主 John ",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#F43F5E",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全职妈妈 Lisa 、大学生 Mike、退休老人 Tom、小微企业主 John ",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0nuxc3yl",
+      "id": "505",
+      "name": "AutoShape 24",
+      "bbox": [
+        924.06,
+        171.18,
+        311.67,
+        150.29
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ih4byhgn",
+      "id": "507",
+      "name": "AutoShape 26",
+      "bbox": [
+        924.06,
+        335.29,
+        311.67,
+        253.61
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r65wju",
+      "id": "508",
+      "name": "AutoShape 27",
+      "bbox": [
+        963.87,
+        530.84,
+        234.59,
+        35.17
+      ],
+      "geometry": "rect",
+      "text": "关于 X1 最常见的 10 个问题解答、配件和激光头如何选配",
+      "textPreview": "关于 X1 最常见的 10 个问题解答、配件和激光头如何选配",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 关于 X1 最常见的 10 个问题解答"
+          },
+          {
+            "index": 2,
+            "text": "、配件和激光头如何选配"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "关于 X1 最常见的 10 个问题解答、配件和激光头如何选配",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "关于 X1 最常见的 10 个问题解答",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "、配件和激光头如何选配",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjudg7ad",
+      "id": "509",
+      "name": "AutoShape 28",
+      "bbox": [
+        924.06,
+        602.91,
+        311.67,
+        100
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#374151",
+      "lineWidth": 1.33
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "512",
+      "name": "AutoShape 7",
+      "bbox": [
+        29.1,
+        211.88,
+        91.23,
+        38.73
+      ],
+      "geometry": "rect",
+      "text": "OGC\n官方素材",
+      "textPreview": "OGC | 官方素材",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "OGC"
+          },
+          {
+            "index": 2,
+            "text": "官方素材"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "OGC",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "OGC",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "官方素材",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "官方",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "素材",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "513",
+      "name": "AutoShape 7",
+      "bbox": [
+        29.1,
+        355.21,
+        91.23,
+        204.93
+      ],
+      "geometry": "rect",
+      "text": "PGC\n红人媒体",
+      "textPreview": "PGC | 红人媒体",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PGC"
+          },
+          {
+            "index": 2,
+            "text": "红人媒体"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PGC",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "PGC",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "红人媒体",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "红人",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "媒体",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "514",
+      "name": "AutoShape 7",
+      "bbox": [
+        29.1,
+        633.34,
+        91.23,
+        53.6
+      ],
+      "geometry": "rect",
+      "text": "UGC\n用户分享",
+      "textPreview": "UGC | 用户分享",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "UGC"
+          },
+          {
+            "index": 2,
+            "text": "用户分享"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "UGC",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "UGC",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "用户分享",
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#FF9300",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "用户",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "分享",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "4",
+      "name": "Rounded Rectangle 3",
+      "bbox": [
+        171.37,
+        81.57,
+        242,
+        75.8
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(16, 185, 129, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "5",
+      "name": "Rounded Rectangle 4",
+      "bbox": [
+        548.87,
+        81.57,
+        289.67,
+        75.8
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "495",
+      "name": "AutoShape 14",
+      "bbox": [
+        513.19,
+        90.21,
+        360,
+        56.53
+      ],
+      "geometry": "rect",
+      "text": "Consideration\n硬核深度评测 ＆ ROI算账对比",
+      "textPreview": "Consideration | 硬核深度评测 ＆ ROI算账对比",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Arial Black",
+        "color": "#FFFFFF",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Consideration"
+          },
+          {
+            "index": 2,
+            "text": "硬核深度评测 ＆ ROI算账对比"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Consideration",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Consideration",
+              "fontSize": 21.33
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "硬核深度评测 ＆ ROI算账对比",
+          "runs": [
+            {
+              "index": 1,
+              "text": "硬核深度评测 ＆ ",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "bold": true
+            },
+            {
+              "index": 2,
+              "text": "ROI",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "bold": true
+            },
+            {
+              "index": 3,
+              "text": "算账对比",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "6",
+      "name": "Rounded Rectangle 5",
+      "bbox": [
+        963.87,
+        81.57,
+        220.33,
+        75.8
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "7",
+      "name": "Right Arrow 6",
+      "bbox": [
+        439.87,
+        108.35,
+        90,
+        38.57
+      ],
+      "geometry": "rightArrow",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(175, 171, 171, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "9",
+      "name": "Right Arrow 8",
+      "bbox": [
+        858.84,
+        108.34,
+        90,
+        38.57
+      ],
+      "geometry": "rightArrow",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "rgba(175, 171, 171, 1)",
+      "lineWidth": 2.67
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "10",
+      "name": "Rounded Rectangle 9",
+      "bbox": [
+        195.11,
+        207.68,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "痛点解决\"前后对比\" 视频",
+      "textPreview": "痛点解决\"前后对比\" 视频",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "痛点解决\"前后对比\" 视频"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "痛点解决\"前后对比\" 视频",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "痛点解决\"前后对比\" 视频",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(16, 185, 129, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "14",
+      "name": "AutoShape 9",
+      "bbox": [
+        171.38,
+        380.86,
+        242,
+        82.38
+      ],
+      "geometry": "rect",
+      "text": "过去的激光机是一次性消费，未来的激光机是终身投资 \n为什么 90% 的激光店都卡在月入XX美元？\n做激光定制最痛苦的 5 件事，你中了几个？\n3 年换了 3 台机器，我花了多少冤枉钱？",
+      "textPreview": "过去的激光机是一次性消费，未来的激光机是终身投资  | 为什么 90% 的激光店都卡在月入XX美元？ | 做激光定制最痛苦的 5 件事，你中了几个？ | 3 年换了 3 台机器，我花了多少冤枉钱？",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 6,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• "
+          },
+          {
+            "index": 2,
+            "text": "过去的激光机是一次性消费，未来的激光机是"
+          },
+          {
+            "index": 3,
+            "text": "终身投资"
+          },
+          {
+            "index": 4,
+            "text": "• 为什么 90% 的激光店都卡在月入XX美元？"
+          },
+          {
+            "index": 5,
+            "text": "• 做激光定制最痛苦的 5 件事，你中了几个？"
+          },
+          {
+            "index": 6,
+            "text": "• 3 年换了 3 台机器，我花了多少冤枉钱？"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "过去的激光机是一次性消费，未来的激光机是终身投资 ",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "过去的激光机是一次性消费，未来的激光机是终身投资 ",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "为什么 90% 的激光店都卡在月入XX美元？",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "为什么 90% 的激光店都卡在月入XX美元？",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 3,
+          "text": "做激光定制最痛苦的 5 件事，你中了几个？",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "做激光定制最痛苦的 5 件事，你中了几个？",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 4,
+          "text": "3 年换了 3 台机器，我花了多少冤枉钱？",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "3 年换了 3 台机器，我花了多少冤枉钱？",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#D9D9D9"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "8",
+      "name": "AutoShape 14",
+      "bbox": [
+        108.2,
+        90.21,
+        360,
+        56.53
+      ],
+      "geometry": "rect",
+      "text": "Awareness\n痛点唤醒 ＆ 趋势科普",
+      "textPreview": "Awareness | 痛点唤醒 ＆ 趋势科普",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Arial Black",
+        "color": "#FFFFFF",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Awareness"
+          },
+          {
+            "index": 2,
+            "text": "痛点唤醒 ＆ 趋势科普"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Awareness",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Awareness",
+              "fontSize": 21.33
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "痛点唤醒 ＆ 趋势科普",
+          "runs": [
+            {
+              "index": 1,
+              "text": "痛点唤醒 ＆ 趋势科普",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "13",
+      "name": "AutoShape 14",
+      "bbox": [
+        970.12,
+        89.22,
+        219.93,
+        56.53
+      ],
+      "geometry": "rect",
+      "text": "Conversion\n真实开箱晒单 ＆ 临门一脚",
+      "textPreview": "Conversion | 真实开箱晒单 ＆ 临门一脚",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 24,
+        "typeface": "Arial Black",
+        "color": "#FFFFFF",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Conversion"
+          },
+          {
+            "index": 2,
+            "text": "真实开箱晒单 ＆ 临门一脚"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Conversion",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Conversion",
+              "fontSize": 21.33
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "真实开箱晒单 ＆ 临门一脚",
+          "runs": [
+            {
+              "index": 1,
+              "text": "真实开箱晒单 ＆ 临门一脚",
+              "fontSize": 16,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "16",
+      "name": "Rounded Rectangle 15",
+      "bbox": [
+        195.12,
+        354.61,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "行业市场趋势",
+      "textPreview": "行业市场趋势",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "行业市场趋势"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "行业市场趋势",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "行业市场趋势",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "textTransform": "none"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(16, 185, 129, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "17",
+      "name": "Rounded Rectangle 16",
+      "bbox": [
+        195.12,
+        484.42,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "KOL痛点共鸣",
+      "textPreview": "KOL痛点共鸣",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "KOL痛点共鸣"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "KOL痛点共鸣",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "KOL痛点共鸣",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "textTransform": "none"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(16, 185, 129, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "18",
+      "name": "Rounded Rectangle 17",
+      "bbox": [
+        195.12,
+        624.91,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "#xToolX1话题",
+      "textPreview": "#xToolX1话题",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "#xToolX1话题"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "#xToolX1话题",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "#xToolX1话题",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "textTransform": "none"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(16, 185, 129, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "11",
+      "name": "Rounded Rectangle 10",
+      "bbox": [
+        594.74,
+        177.38,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "产品视频",
+      "textPreview": "产品视频",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "产品视频"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "产品视频",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "产品视频",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "12",
+      "name": "Rounded Rectangle 11",
+      "bbox": [
+        594.74,
+        213.88,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": " 产品背后故事/技术讲解篇",
+      "textPreview": "产品背后故事/技术讲解篇",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": " 产品背后故事/技术讲解篇"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": " 产品背后故事/技术讲解篇",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": " 产品背后故事/技术讲解篇",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "15",
+      "name": "Rounded Rectangle 14",
+      "bbox": [
+        594.74,
+        252.54,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "短视频：卖点场景和利益点",
+      "textPreview": "短视频：卖点场景和利益点",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "短视频：卖点场景和利益点"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "短视频：卖点场景和利益点",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "短视频：卖点场景和利益点",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "20",
+      "name": "Rounded Rectangle 19",
+      "bbox": [
+        594.74,
+        289.02,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "对比类文章：VSCO2/多机",
+      "textPreview": "对比类文章：VSCO2/多机",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "对比类文章：VSCO2/多机"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "对比类文章：VSCO2/多机",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "对比类文章：",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "VSCO2/",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 3,
+              "text": "多机",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "21",
+      "name": "Rounded Rectangle 20",
+      "bbox": [
+        594.74,
+        346.88,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "深度测评+极限测试",
+      "textPreview": "深度测评+极限测试",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "深度测评+极限测试"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "深度测评+极限测试",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "深度测评+极限测试",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "22",
+      "name": "Rounded Rectangle 21",
+      "bbox": [
+        594.74,
+        513.53,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "多机选择/竞品对比",
+      "textPreview": "多机选择/竞品对比",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "多机选择/竞品对比"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "多机选择/竞品对比",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "多机选择",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "/",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 3,
+              "text": "竞品对比",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "23",
+      "name": "Rounded Rectangle 22",
+      "bbox": [
+        594.74,
+        444.55,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "真实商业ROI",
+      "textPreview": "真实商业ROI",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "真实商业ROI"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "真实商业ROI",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "真实商业",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "ROI",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "24",
+      "name": "Rounded Rectangle 23",
+      "bbox": [
+        594.74,
+        552.47,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "场景化创意展示",
+      "textPreview": "场景化创意展示",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "场景化创意展示"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "场景化创意展示",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "场景化创意展示",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "25",
+      "name": "Rounded Rectangle 24",
+      "bbox": [
+        599.87,
+        624.9,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "普通人X1 创业成功纪录片",
+      "textPreview": "普通人X1 创业成功纪录片",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "普通人X1 创业成功纪录片"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "普通人X1 创业成功纪录片",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "普通人X1 创业成功纪录片",
+              "fontSize": 13.33,
+              "typeface": "Arial",
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(0, 176, 240, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "26",
+      "name": "AutoShape 18",
+      "bbox": [
+        534.31,
+        375.67,
+        311.96,
+        61.1
+      ],
+      "geometry": "rect",
+      "text": "功能测试类：全材质/厚度极限测试、同一加工中三头无缝切换工作实况、大幅面彩色金属雕刻实测\n深度技术拆解：LaserSwap™技术、四轴联动难度在哪、X1 的模块化设计未来可以升级到什么程度",
+      "textPreview": "功能测试类：全材质/厚度极限测试、同一加工中三头无缝切换工作实况、大幅面彩色金属雕刻实测 | 深度技术拆解：LaserSwap™技术、四轴联动难度在哪、X1 的模块化设计未来可以升级到什么程度",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 5,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 功能测试类：全材质/厚度极限测试、"
+          },
+          {
+            "index": 2,
+            "text": "同一加工中三头无缝切换工作实况"
+          },
+          {
+            "index": 3,
+            "text": "、大幅面彩色金属雕刻实测"
+          },
+          {
+            "index": 4,
+            "text": "• 深度技术拆解：LaserSwap™技术、四轴联动难度在哪、X1"
+          },
+          {
+            "index": 5,
+            "text": "的模块化设计未来可以升级到什么程度"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "功能测试类：全材质/厚度极限测试、同一加工中三头无缝切换工作实况、大幅面彩色金属雕刻实测",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "功能测试类：",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2",
+              "bold": true
+            },
+            {
+              "index": 2,
+              "text": "全材质",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 3,
+              "text": "/",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 4,
+              "text": "厚度极限测试",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 5,
+              "text": "、",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 6,
+              "text": "同一加工中三头无缝切换工作实况",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 7,
+              "text": "、大幅面彩色金属雕刻实测",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "深度技术拆解：LaserSwap™技术、四轴联动难度在哪、X1 的模块化设计未来可以升级到什么程度",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "深度技术拆解：",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2",
+              "bold": true
+            },
+            {
+              "index": 2,
+              "text": "LaserSwap™技术、四轴联动难度在哪、X1 的模块化设计未来可以升级到什么程度",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "27",
+      "name": "AutoShape 18",
+      "bbox": [
+        534.31,
+        472.9,
+        311.96,
+        31.7
+      ],
+      "geometry": "rect",
+      "text": "X1 能做的 10 个高利润小生意、用 X1 从 0 到 1开一个定制礼品店、不同行业的人怎么用X1赚钱？",
+      "textPreview": "X1 能做的 10 个高利润小生意、用 X1 从 0 到 1开一个定制礼品店、不同行业的人怎么用X1赚钱？",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• X1 能做的 10 个高利润小生意、用 X1 从 0 到"
+          },
+          {
+            "index": 2,
+            "text": "1开一个定制礼品店、不同行业的人怎么用X1赚钱？"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "X1 能做的 10 个高利润小生意、用 X1 从 0 到 1开一个定制礼品店、不同行业的人怎么用X1赚钱？",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "X1 能做的 10 个高利润小生意、用 X1 从 0 到 1开一个定制礼品店、",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            },
+            {
+              "index": 2,
+              "text": "不同行业的人怎么用X1赚钱？",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#F2F2F2"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "29",
+      "name": "Rounded Rectangle 28",
+      "bbox": [
+        980.93,
+        196.41,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "开箱教程与各功能演示视频",
+      "textPreview": "开箱教程与各功能演示视频",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "开箱教程与各功能演示视频"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "开箱教程与各功能演示视频",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "开箱教程与各功能演示视频",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "30",
+      "name": "Rounded Rectangle 29",
+      "bbox": [
+        980.93,
+        233.93,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "X1 配置推荐指南",
+      "textPreview": "X1 配置推荐指南",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "X1 配置推荐指南"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "X1 配置推荐指南",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "X1 配置推荐指南",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1w7mp0b",
+      "id": "31",
+      "name": "Rounded Rectangle 30",
+      "bbox": [
+        980.93,
+        271.6,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": " 产品详情页",
+      "textPreview": "产品详情页",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": " 产品详情页"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": " 产品详情页",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": " 产品详情页",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/psfil0rq",
+      "id": "32",
+      "name": "Rounded Rectangle 31",
+      "bbox": [
+        980.93,
+        355.21,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": " 新手购机真实体验",
+      "textPreview": "新手购机真实体验",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": " 新手购机真实体验"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": " 新手购机真实体验",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": " 新手购机真实体验",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7mp0bi9",
+      "id": "33",
+      "name": "Rounded Rectangle 32",
+      "bbox": [
+        980.93,
+        429.42,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "ROI计算、回本周期内容",
+      "textPreview": "ROI计算、回本周期内容",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ROI计算、回本周期内容"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ROI计算、回本周期内容",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ROI计算、回本周期内容",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "34",
+      "name": "Rounded Rectangle 33",
+      "bbox": [
+        980.93,
+        504.6,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": "问题解答类",
+      "textPreview": "问题解答类",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "问题解答类"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "问题解答类",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "问题解答类",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "35",
+      "name": "AutoShape 27",
+      "bbox": [
+        963.87,
+        380.86,
+        246,
+        36.11
+      ],
+      "geometry": "rect",
+      "text": "X1 开箱到第一个成品，全程无剪辑\n新手用 X1 能做什么？5 个最简单的入门项目",
+      "textPreview": "X1 开箱到第一个成品，全程无剪辑 | 新手用 X1 能做什么？5 个最简单的入门项目",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• X1 开箱到第一个成品，全程无剪辑"
+          },
+          {
+            "index": 2,
+            "text": "• 新手用 X1 能做什么？5 个最简单的入门项目"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "X1 开箱到第一个成品，全程无剪辑",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "X1 开箱到第一个成品，全程无剪辑",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        },
+        {
+          "index": 2,
+          "text": "新手用 X1 能做什么？5 个最简单的入门项目",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "新手用 X1 能做什么？5 个最简单的入门项目",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pg3ex0nu",
+      "id": "36",
+      "name": "AutoShape 27",
+      "bbox": [
+        963.87,
+        458.18,
+        234.59,
+        26.24
+      ],
+      "geometry": "rect",
+      "text": "我用 X1 在 30 天内赚回了成本、不同业务类型多久能回本、我用 X1 一周赚了多少钱？",
+      "textPreview": "我用 X1 在 30 天内赚回了成本、不同业务类型多久能回本、我用 X1 一周赚了多少钱？",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "• 我用 X1 在 30 天内赚回了成本"
+          },
+          {
+            "index": 2,
+            "text": "、不同业务类型多久能回本、我用 X1"
+          },
+          {
+            "index": 3,
+            "text": "一周赚了多少钱？"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "我用 X1 在 30 天内赚回了成本、不同业务类型多久能回本、我用 X1 一周赚了多少钱？",
+          "bulletCharacter": "•",
+          "marginLeft": 171450,
+          "indent": -171450,
+          "lineSpacingPercent": 120000,
+          "resolvedTextStyle": {
+            "typeface": "Arial Black",
+            "color": "#0EA5E9"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "我用 X1 在 30 天内赚回了成本",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            },
+            {
+              "index": 2,
+              "text": "、不同业务类型多久能回本、我用 X1 一周赚了多少钱？",
+              "fontSize": 10.67,
+              "typeface": "微软雅黑",
+              "color": "#FFFFFF"
+            }
+          ],
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wval87ed",
+      "id": "37",
+      "name": "Rounded Rectangle 36",
+      "bbox": [
+        982.19,
+        624.9,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": " #xToolX1晒单征集活动",
+      "textPreview": "#xToolX1晒单征集活动",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": " #xToolX1晒单征集活动"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": " #xToolX1晒单征集活动",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": " #xToolX1晒单征集活动",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "38",
+      "name": "Rounded Rectangle 37",
+      "bbox": [
+        982.2,
+        660.14,
+        197.94,
+        26.24
+      ],
+      "geometry": "roundRect",
+      "text": " 社群“种草”与问答互助生态",
+      "textPreview": "社群“种草”与问答互助生态",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "vertical": 1,
+        "rotation": 0,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "wrap": "square",
+        "autoFit": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": " 社群“种草”与问答互助生态"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": " 社群“种草”与问答互助生态",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 100000,
+          "spaceBefore": 0,
+          "spaceAfter": 0,
+          "resolvedTextStyle": {
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": " 社群“种草”与问答互助生态",
+              "fontSize": 13.33,
+              "color": "#FFFFFF"
+            }
+          ],
+          "bulletCharacter": ""
+        }
+      ],
+      "fillColor": "rgba(244, 63, 94, 1)",
+      "lineWidth": 1.67
+    }
+  ],
+  "composeRuns": []
+}

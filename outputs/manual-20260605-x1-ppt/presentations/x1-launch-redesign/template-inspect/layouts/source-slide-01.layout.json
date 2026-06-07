@@ -1,0 +1,385 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/2x4nap4r",
+    "id": "2x4nap4r",
+    "slide": 2,
+    "layoutId": "/ppt/slideLayouts/slideLayout12.xml",
+    "layoutName": "默认主题",
+    "layoutType": "tx",
+    "masterLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+    "backgroundColor": "#111827",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "Office 主题​​",
+    "colors": {
+      "accent1": "#4472C4",
+      "accent2": "#ED7D31",
+      "accent3": "#A5A5A5",
+      "accent4": "#FFC000",
+      "accent5": "#5B9BD5",
+      "accent6": "#70AD47",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#A7A7A7",
+      "lt2": "#535353",
+      "hlink": "#0000FF",
+      "folHlink": "#FF00FF"
+    },
+    "fontScheme": {
+      "name": "Office 主题​​",
+      "majorFont": {
+        "latinTypeface": "Helvetica",
+        "eastAsianTypeface": "Helvetica",
+        "complexScriptTypeface": "Helvetica"
+      },
+      "minorFont": {
+        "latinTypeface": "Arial",
+        "eastAsianTypeface": "Arial",
+        "complexScriptTypeface": "Arial"
+      }
+    },
+    "typefaces": [
+      "Arial",
+      "Arial Black",
+      "Helvetica"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "/ppt/slideLayouts/slideLayout12.xml",
+      "name": "默认主题",
+      "type": "tx",
+      "parentLayoutId": "/ppt/slideMasters/slideMaster1.xml",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "layout",
+          "aid": "template/layout//ppt/slideLayouts/slideLayout12.xml/113",
+          "id": "113",
+          "name": "幻灯片编号",
+          "bbox": [
+            618.67,
+            648,
+            298.67,
+            38.67
+          ],
+          "geometry": "rect"
+        }
+      ]
+    },
+    {
+      "scope": "master",
+      "id": "/ppt/slideMasters/slideMaster1.xml",
+      "type": "master",
+      "backgroundColor": "#FFFFFF",
+      "elements": [
+        {
+          "order": 1,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/2",
+          "id": "2",
+          "name": "标题文本",
+          "bbox": [
+            64,
+            9.67,
+            1152,
+            158.33
+          ],
+          "geometry": "rect",
+          "text": "标题文本",
+          "textPreview": "标题文本",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "标题文本",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "标题文本"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 2,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/3",
+          "id": "3",
+          "name": "正文级别 1…",
+          "bbox": [
+            64,
+            168,
+            1152,
+            552
+          ],
+          "geometry": "rect",
+          "text": "正文级别 1\n正文级别 2\n正文级别 3\n正文级别 4\n正文级别 5",
+          "textPreview": "正文级别 1 | 正文级别 2 | 正文级别 3 | 正文级别 4 | 正文级别 5",
+          "resolvedTextStyle": {
+            "autoFit": "shrinkText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "paragraphs": [
+            {
+              "index": 1,
+              "text": "正文级别 1",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 1"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "text": "正文级别 2",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 2"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "text": "正文级别 3",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 3"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "text": "正文级别 4",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 4"
+                }
+              ]
+            },
+            {
+              "index": 5,
+              "text": "正文级别 5",
+              "runs": [
+                {
+                  "index": 1,
+                  "text": "正文级别 5"
+                }
+              ]
+            }
+          ],
+          "lineWidth": 1.33
+        },
+        {
+          "order": 3,
+          "kind": "shape",
+          "scope": "master",
+          "aid": "template/master//ppt/slideMasters/slideMaster1.xml/4",
+          "id": "4",
+          "name": "幻灯片编号",
+          "bbox": [
+            872.12,
+            504.81,
+            21.88,
+            20.14
+          ],
+          "geometry": "rect",
+          "resolvedTextStyle": {
+            "anchor": 2,
+            "verticalAlignment": "middle",
+            "wrap": "none",
+            "autoFit": "resizeShapeToFitText",
+            "insets": {
+              "top": 3.6,
+              "right": 3.6,
+              "bottom": 3.6,
+              "left": 3.6
+            }
+          },
+          "lineWidth": 1.33
+        }
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7u54zido",
+      "id": "122",
+      "name": "AutoShape 2",
+      "bbox": [
+        0,
+        506.67,
+        1280,
+        213.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "lineWidth": 1.33
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8bat47",
+      "id": "123",
+      "name": "AutoShape 4",
+      "bbox": [
+        0,
+        250.18,
+        1280,
+        96.93
+      ],
+      "geometry": "rect",
+      "text": "X1 新品上市方案",
+      "textPreview": "X1 新品上市方案",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 64,
+        "typeface": "Arial Black",
+        "color": "#FFFFFF",
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "autoFit": "resizeShapeToFitText",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "X1 新品上市方案"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "X1 新品上市方案",
+          "runs": [
+            {
+              "index": 1,
+              "text": "X1 新品上市方案"
+            }
+          ],
+          "bulletCharacter": "",
+          "marginLeft": 0,
+          "indent": 0,
+          "lineSpacingPercent": 125000,
+          "spaceBefore": 0,
+          "spaceAfter": 0
+        }
+      ],
+      "lineWidth": 1.33
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc7u54zi",
+      "id": "124",
+      "name": "AutoShape 5",
+      "bbox": [
+        586.67,
+        432.73,
+        106.67,
+        5.33
+      ],
+      "geometry": "roundRect",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "tx1",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "textTransform": "none",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": ""
+          }
+        ]
+      },
+      "fillColor": "#34D399",
+      "lineWidth": 1.33
+    }
+  ],
+  "composeRuns": []
+}

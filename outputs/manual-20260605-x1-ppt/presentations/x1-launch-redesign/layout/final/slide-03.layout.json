@@ -1,0 +1,2581 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/38mv11",
+    "id": "38mv11",
+    "slide": 3,
+    "layoutId": "7c4ede10-2a5d-43f3-b232-50c309c4be48",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "ba8fe950-1b79-4dc1-9d96-122599314d81",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Arial",
+      "Noto Sans SC"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "7c4ede10-2a5d-43f3-b232-50c309c4be48",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "ba8fe950-1b79-4dc1-9d96-122599314d81",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "ba8fe950-1b79-4dc1-9d96-122599314d81",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sji5snel",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#0B1322",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ylc7u54",
+      "id": "2",
+      "bbox": [
+        0,
+        540,
+        1280,
+        180
+      ],
+      "geometry": "rect",
+      "fillColor": "#0D2631",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/adsji5sn",
+      "id": "3",
+      "bbox": [
+        80,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lszqtcj6",
+      "id": "4",
+      "bbox": [
+        160,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s72x4nap",
+      "id": "5",
+      "bbox": [
+        240,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3m94fu18",
+      "id": "6",
+      "bbox": [
+        320,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a5gbq1or",
+      "id": "7",
+      "bbox": [
+        400,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hoza1gvy",
+      "id": "8",
+      "bbox": [
+        480,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "9",
+      "bbox": [
+        560,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "10",
+      "bbox": [
+        640,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "11",
+      "bbox": [
+        720,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "12",
+      "bbox": [
+        800,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "13",
+      "bbox": [
+        880,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "14",
+      "bbox": [
+        960,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "15",
+      "bbox": [
+        1040,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8z25kb6x",
+      "id": "16",
+      "bbox": [
+        1120,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "17",
+      "bbox": [
+        1200,
+        0,
+        1,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.33333)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "18",
+      "bbox": [
+        0,
+        80,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "19",
+      "bbox": [
+        0,
+        160,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "20",
+      "bbox": [
+        0,
+        240,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2t83itgf",
+      "id": "21",
+      "bbox": [
+        0,
+        320,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "22",
+      "bbox": [
+        0,
+        400,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "23",
+      "bbox": [
+        0,
+        480,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqd4vmtw",
+      "id": "24",
+      "bbox": [
+        0,
+        560,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25kb6xkf",
+      "id": "25",
+      "bbox": [
+        0,
+        640,
+        1280,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(20, 50, 74, 0.26667)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9w3m94fu",
+      "id": "26",
+      "bbox": [
+        64,
+        64,
+        88,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "27",
+      "bbox": [
+        1128,
+        64,
+        88,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "28",
+      "bbox": [
+        54,
+        38,
+        1160,
+        54
+      ],
+      "geometry": "rect",
+      "text": "信息桥梁：The Next-Gen All-In-One Laser Factory",
+      "textPreview": "信息桥梁：The Next-Gen All-In-One Laser Factory",
+      "resolvedFontSize": 33,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 33,
+        "typeface": "Noto Sans SC",
+        "color": "#31E5A1",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "信息桥梁：The Next-Gen All-In-One Laser Factory"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "信息桥梁：The Next-Gen All-In-One Laser Factory",
+          "resolvedTextStyle": {
+            "fontSize": 33,
+            "typeface": "Noto Sans SC",
+            "color": "#31E5A1",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "信息桥梁：The Next-Gen All-In-One Laser Factory",
+              "fontSize": 33,
+              "typeface": "Noto Sans SC",
+              "color": "#31E5A1",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "29",
+      "bbox": [
+        376,
+        106,
+        540,
+        26
+      ],
+      "geometry": "rect",
+      "text": "All the Best Lasers, Built into One",
+      "textPreview": "All the Best Lasers, Built into One",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 21,
+        "typeface": "Arial",
+        "color": "#12B8F2",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "All the Best Lasers, Built into One"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "All the Best Lasers, Built into One",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "typeface": "Arial",
+            "color": "#12B8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "All the Best Lasers, Built into One",
+              "fontSize": 21,
+              "typeface": "Arial",
+              "color": "#12B8F2",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "30",
+      "bbox": [
+        64,
+        172,
+        276,
+        362
+      ],
+      "geometry": "rect",
+      "fillColor": "#111D2E",
+      "lineColor": "#1F394E",
+      "lineWidth": 1
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "31",
+      "bbox": [
+        64,
+        172,
+        276,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "32",
+      "bbox": [
+        86,
+        200,
+        116,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "33",
+      "bbox": [
+        86,
+        204,
+        116,
+        18
+      ],
+      "geometry": "rect",
+      "text": "全能进化",
+      "textPreview": "全能进化",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全能进化"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全能进化",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全能进化",
+              "fontSize": 15,
+              "typeface": "Noto Sans SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "34",
+      "bbox": [
+        86,
+        236,
+        232,
+        24
+      ],
+      "geometry": "rect",
+      "text": "全光源覆盖，生意无边界",
+      "textPreview": "全光源覆盖，生意无边界",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11.51,
+        "typeface": "Noto Sans SC",
+        "color": "#31E5A1",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全光源覆盖，生意无边界"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全光源覆盖，生意无边界",
+          "resolvedTextStyle": {
+            "fontSize": 11.51,
+            "typeface": "Noto Sans SC",
+            "color": "#31E5A1",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全光源覆盖，生意无边界",
+              "fontSize": 11.51,
+              "typeface": "Noto Sans SC",
+              "color": "#31E5A1",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "35",
+      "bbox": [
+        86,
+        289,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "36",
+      "bbox": [
+        102,
+        284,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+      "textPreview": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "首创多光源可调平台，一台设备集成多"
+          },
+          {
+            "index": 2,
+            "text": "种激光源，实现“一台顶5台”的超高性价"
+          },
+          {
+            "index": 3,
+            "text": "比配置。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "首创多光源可调平台，一台设备集成多种激光源，实现“一台顶5台”的超高性价比配置。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "37",
+      "bbox": [
+        86,
+        357,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3ylc7u5",
+      "id": "38",
+      "bbox": [
+        102,
+        352,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+      "textPreview": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "兼容百种材料工艺，轻松应对复杂材质"
+          },
+          {
+            "index": 2,
+            "text": "与多样SKU需求。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "兼容百种材料工艺，轻松应对复杂材质与多样SKU需求。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kre1w7m",
+      "id": "39",
+      "bbox": [
+        86,
+        425,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgfmlkjm",
+      "id": "40",
+      "bbox": [
+        102,
+        420,
+        218,
+        72
+      ],
+      "geometry": "rect",
+      "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+      "textPreview": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "多工艺协同加工，一机即可完成高阶复"
+          },
+          {
+            "index": 2,
+            "text": "杂合成品制作，打破传统设备的单一功"
+          },
+          {
+            "index": 3,
+            "text": "能限制。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "多工艺协同加工，一机即可完成高阶复杂合成品制作，打破传统设备的单一功能限制。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vmtwra5",
+      "id": "41",
+      "bbox": [
+        355,
+        172,
+        276,
+        362
+      ],
+      "geometry": "rect",
+      "fillColor": "#111D2E",
+      "lineColor": "#1F394E",
+      "lineWidth": 1
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "42",
+      "bbox": [
+        355,
+        172,
+        276,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "43",
+      "bbox": [
+        377,
+        200,
+        116,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvu9kni",
+      "id": "44",
+      "bbox": [
+        377,
+        204,
+        116,
+        18
+      ],
+      "geometry": "rect",
+      "text": "产能革命",
+      "textPreview": "产能革命",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "产能革命"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "产能革命",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "产能革命",
+              "fontSize": 15,
+              "typeface": "Noto Sans SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47y1kre1",
+      "id": "45",
+      "bbox": [
+        377,
+        236,
+        232,
+        24
+      ],
+      "geometry": "rect",
+      "text": "极速生产，大有可为",
+      "textPreview": "极速生产，大有可为",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11.51,
+        "typeface": "Noto Sans SC",
+        "color": "#12B8F2",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "极速生产，大有可为"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "极速生产，大有可为",
+          "resolvedTextStyle": {
+            "fontSize": 11.51,
+            "typeface": "Noto Sans SC",
+            "color": "#12B8F2",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "极速生产，大有可为",
+              "fontSize": 11.51,
+              "typeface": "Noto Sans SC",
+              "color": "#12B8F2",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm58z25k",
+      "id": "46",
+      "bbox": [
+        377,
+        289,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1cfa9w3",
+      "id": "47",
+      "bbox": [
+        393,
+        284,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+      "textPreview": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "4000mm/s"
+          },
+          {
+            "index": 2,
+            "text": "极速生产速度，小批量订单可瞬间拉满"
+          },
+          {
+            "index": 3,
+            "text": "效率，大幅压缩交付周期。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "4000mm/s 极速生产速度，小批量订单可瞬间拉满效率，大幅压缩交付周期。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "48",
+      "bbox": [
+        377,
+        357,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "49",
+      "bbox": [
+        393,
+        352,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+      "textPreview": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "拥有610×305mm级别振镜幅面，轻松承"
+          },
+          {
+            "index": 2,
+            "text": "接大尺寸设计需求，拓展业务边界。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "拥有610×305mm级别振镜幅面，轻松承接大尺寸设计需求，拓展业务边界。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8bat47",
+      "id": "50",
+      "bbox": [
+        377,
+        425,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#12B8F2",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7u54zido",
+      "id": "51",
+      "bbox": [
+        393,
+        420,
+        218,
+        72
+      ],
+      "geometry": "rect",
+      "text": "CoreXY 运动框架\n2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+      "textPreview": "CoreXY 运动框架 | 2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CoreXY 运动框架"
+          },
+          {
+            "index": 2,
+            "text": "2500mm/s²"
+          },
+          {
+            "index": 3,
+            "text": "加速度，高加速度矢量切割，转角不掉"
+          },
+          {
+            "index": 4,
+            "text": "速。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CoreXY 运动框架",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "CoreXY 运动框架",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2500mm/s² 加速度，高加速度矢量切割，转角不掉速。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfyxobm5",
+      "id": "52",
+      "bbox": [
+        646,
+        172,
+        276,
+        362
+      ],
+      "geometry": "rect",
+      "fillColor": "#111D2E",
+      "lineColor": "#1F394E",
+      "lineWidth": 1
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0rqd4vm",
+      "id": "53",
+      "bbox": [
+        646,
+        172,
+        276,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#4E8DFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/eloj2t83",
+      "id": "54",
+      "bbox": [
+        668,
+        200,
+        116,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#4E8DFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/36hcrmhk",
+      "id": "55",
+      "bbox": [
+        668,
+        204,
+        116,
+        18
+      ],
+      "geometry": "rect",
+      "text": "极简智造",
+      "textPreview": "极简智造",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "极简智造"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "极简智造",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "极简智造",
+              "fontSize": 15,
+              "typeface": "Noto Sans SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wra5gbq1",
+      "id": "56",
+      "bbox": [
+        668,
+        236,
+        232,
+        24
+      ],
+      "geometry": "rect",
+      "text": "准备更少，出手更准",
+      "textPreview": "准备更少，出手更准",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11.51,
+        "typeface": "Noto Sans SC",
+        "color": "#4E8DFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "准备更少，出手更准"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "准备更少，出手更准",
+          "resolvedTextStyle": {
+            "fontSize": 11.51,
+            "typeface": "Noto Sans SC",
+            "color": "#4E8DFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "准备更少，出手更准",
+              "fontSize": 11.51,
+              "typeface": "Noto Sans SC",
+              "color": "#4E8DFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc7u54zi",
+      "id": "57",
+      "bbox": [
+        668,
+        289,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#4E8DFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/epkzupwb",
+      "id": "58",
+      "bbox": [
+        684,
+        284,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+      "textPreview": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "全自动可视化极简智控，操作直观易懂"
+          },
+          {
+            "index": 2,
+            "text": "，新手也能极速上手，省时更高效。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "全自动可视化极简智控，操作直观易懂，新手也能极速上手，省时更高效。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7adsji5s",
+      "id": "59",
+      "bbox": [
+        668,
+        357,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#4E8DFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 60,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "60",
+      "bbox": [
+        684,
+        352,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+      "textPreview": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "配备双摄像头智能定位，实现“所见即所"
+          },
+          {
+            "index": 2,
+            "text": "得”，仅需3秒即可完成精准定位，告别"
+          },
+          {
+            "index": 3,
+            "text": "繁琐调试。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "配备双摄像头智能定位，实现“所见即所得”，仅需3秒即可完成精准定位，告别繁琐调试。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 61,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "61",
+      "bbox": [
+        668,
+        425,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#4E8DFF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 62,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "62",
+      "bbox": [
+        684,
+        420,
+        218,
+        72
+      ],
+      "geometry": "rect",
+      "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+      "textPreview": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "预知式人工智能料库自动排单，智能规"
+          },
+          {
+            "index": 2,
+            "text": "避错误流程，从源头避免批量报废风险"
+          },
+          {
+            "index": 3,
+            "text": "。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "预知式人工智能料库自动排单，智能规避错误流程，从源头避免批量报废风险。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 63,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "63",
+      "bbox": [
+        937,
+        172,
+        276,
+        362
+      ],
+      "geometry": "rect",
+      "fillColor": "#111D2E",
+      "lineColor": "#1F394E",
+      "lineWidth": 1
+    },
+    {
+      "order": 64,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "64",
+      "bbox": [
+        937,
+        172,
+        276,
+        4
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 65,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "65",
+      "bbox": [
+        959,
+        200,
+        116,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 66,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "66",
+      "bbox": [
+        959,
+        204,
+        116,
+        18
+      ],
+      "geometry": "rect",
+      "text": "可靠护航",
+      "textPreview": "可靠护航",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 15,
+        "typeface": "Noto Sans SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "可靠护航"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "可靠护航",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "typeface": "Noto Sans SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "可靠护航",
+              "fontSize": 15,
+              "typeface": "Noto Sans SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 67,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "67",
+      "bbox": [
+        959,
+        236,
+        232,
+        24
+      ],
+      "geometry": "rect",
+      "text": "工业级防护，长时间更安心",
+      "textPreview": "工业级防护，长时间更安心",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 11.51,
+        "typeface": "Noto Sans SC",
+        "color": "#31E5A1",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "工业级防护，长时间更安心"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "工业级防护，长时间更安心",
+          "resolvedTextStyle": {
+            "fontSize": 11.51,
+            "typeface": "Noto Sans SC",
+            "color": "#31E5A1",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "工业级防护，长时间更安心",
+              "fontSize": 11.51,
+              "typeface": "Noto Sans SC",
+              "color": "#31E5A1",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 68,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "68",
+      "bbox": [
+        959,
+        289,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 69,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "69",
+      "bbox": [
+        975,
+        284,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "搭载全域智能安全防护，秒发现秒灭火。",
+      "textPreview": "搭载全域智能安全防护，秒发现秒灭火。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "搭载全域智能安全防护，秒发现秒灭火"
+          },
+          {
+            "index": 2,
+            "text": "。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "搭载全域智能安全防护，秒发现秒灭火。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "搭载全域智能安全防护，秒发现秒灭火。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 70,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0je9cvix",
+      "id": "70",
+      "bbox": [
+        959,
+        357,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 71,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t47y1kre",
+      "id": "71",
+      "bbox": [
+        975,
+        352,
+        218,
+        58
+      ],
+      "geometry": "rect",
+      "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+      "textPreview": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "一体压铸工业级机身，高精度加工且稳"
+          },
+          {
+            "index": 2,
+            "text": "定，旺季连轴转依旧精准稳定。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "一体压铸工业级机身，高精度加工且稳定，旺季连轴转依旧精准稳定。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 72,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/idonyd0z",
+      "id": "72",
+      "bbox": [
+        959,
+        425,
+        6,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#31E5A1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 73,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/byhgn29g",
+      "id": "73",
+      "bbox": [
+        975,
+        420,
+        218,
+        72
+      ],
+      "geometry": "rect",
+      "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+      "textPreview": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+      "resolvedFontSize": 12.09,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.09,
+        "typeface": "Noto Sans SC",
+        "color": "#F5F7FB",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "达到Class1"
+          },
+          {
+            "index": 2,
+            "text": "家用级安全标准，安全无隐患，无论是"
+          },
+          {
+            "index": 3,
+            "text": "工作室还是门店经营，均无使用禁区。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+          "resolvedTextStyle": {
+            "fontSize": 12.09,
+            "typeface": "Noto Sans SC",
+            "color": "#F5F7FB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "达到Class1 家用级安全标准，安全无隐患，无论是工作室还是门店经营，均无使用禁区。",
+              "fontSize": 12.09,
+              "typeface": "Noto Sans SC",
+              "color": "#F5F7FB"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 74,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0rqd4vmt",
+      "id": "74",
+      "bbox": [
+        54,
+        578,
+        1172,
+        78
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E1D2E",
+      "lineColor": "#31E5A1",
+      "lineWidth": 1.2
+    },
+    {
+      "order": 75,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tcj6tova",
+      "id": "75",
+      "bbox": [
+        82,
+        604,
+        1116,
+        32
+      ],
+      "geometry": "rect",
+      "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+      "textPreview": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+      "resolvedFontSize": 13.2,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 13.2,
+        "typeface": "Noto Sans SC",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 &"
+          },
+          {
+            "index": 2,
+            "text": "行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+          "resolvedTextStyle": {
+            "fontSize": 13.2,
+            "typeface": "Noto Sans SC",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "为【欧美个人SMB店主】在【旺季爆单赶工 & 跨材质定制订单】场景下，通过【4000mm/s四轴联动巨幅系统 & 行业首创多光源】，实现【单人产能利润的指数级爆发与极低成本的无边界扩品】！",
+              "fontSize": 13.2,
+              "typeface": "Noto Sans SC",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
